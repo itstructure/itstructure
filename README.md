@@ -15,13 +15,16 @@ Together my Laravel packages make a toolkit for an admin panel: lists, detail pa
 | [laravel-multilingual-tools](https://github.com/itstructure/laravel-multilingual-tools) | Multilingual content: translation tables, languages in the database, `$page->title_en` syntax. |
 | [laravel-multi-menu](https://github.com/itstructure/laravel-multi-menu) | Multilevel menu widget. |
 
-## 🛒 See them working together
-
-[**laravel-microshop**](https://github.com/itstructure/laravel-microshop) - a demo project, where all the packages work together in one admin panel.
+**See them working together:** [laravel-microshop](https://github.com/itstructure/laravel-microshop) - source code of a demo project, where the packages work together in one admin panel. A good example of how to install and connect them.
 
 ## 🗂 Yii2 packages
 
 Stable, in maintenance mode: [admin module](https://github.com/itstructure/yii2-admin-module) · [RBAC module](https://github.com/itstructure/yii2-rbac-module) · [multi format uploader](https://github.com/itstructure/yii2-multi-format-uploader) · [field widgets](https://github.com/itstructure/yii2-field-widgets) · [CKEditor widget](https://github.com/itstructure/yii2-ckeditor) · [multilevel menu](https://github.com/itstructure/yii2-multi-level-menu) · [sitemap generator](https://github.com/itstructure/yii2-sitemap-generator)
+
+**See them working together** - source code of Yii2 project templates, which use these packages:
+
+- [yii2-template-simple](https://github.com/itstructure/yii2-template-simple) - a project template with an admin panel.
+- [yii2-template-multilanguage](https://github.com/itstructure/yii2-template-multilanguage) - a project template with multilingual content and multilingual admin panel.
 
 ## 🛠 Stack
 
@@ -29,4 +32,4 @@ PHP · Laravel · Yii2 · MySQL / MariaDB · PostgreSQL · JavaScript · Bootstr
 
 ## 📫 Contacts
 
-🌐 [pack-develop.info](https://pack-develop.info) · ✉️ girnikandrey@gmail.com
+✉️ girnikandrey@gmail.com
