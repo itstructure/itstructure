@@ -1,6 +1,6 @@
 # Hi, I'm Andrey Girnik 👋
 
-PHP developer. I build **open-source packages for Laravel admin panels** and maintain them since 2018.
+Full-stack web developer: backend on PHP (Laravel, Yii2), frontend, databases and Docker. I build **open-source packages for Laravel admin panels** and maintain them since 2018.
 
 Together my Laravel packages make a toolkit for an admin panel: lists, detail pages, access rights, files and multilingual content. Each package is tested on the whole range of supported PHP and Laravel versions.
 
@@ -28,7 +28,10 @@ Stable, in maintenance mode: [admin module](https://github.com/itstructure/yii2-
 
 ## 🛠 Stack
 
-PHP · Laravel · Yii2 · MySQL / MariaDB · PostgreSQL · JavaScript · Bootstrap · Docker · PHPUnit · GitHub Actions
+**Backend:** PHP · Laravel · Yii2 · REST API
+**Frontend:** JavaScript · HTML · CSS · Bootstrap · jQuery
+**Databases:** MySQL / MariaDB · PostgreSQL
+**Tools:** Docker · Git · PHPUnit · GitHub Actions
 
 ## 📫 Contacts
 
